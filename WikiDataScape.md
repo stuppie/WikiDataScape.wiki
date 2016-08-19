@@ -1,4 +1,3 @@
-## WikiDataScape
 **WikiDataScape** is a Cytoscape app for interactive browsing of [WikiData](https://www.wikidata.org/). Wikidata is a free and open knowledge base that can be read and edited by both humans and machines, and acts as central storage for **structured data**. There are several active WikiProjects that are dedicated to annotating biological entities. 
 See: [Gene Wiki](https://en.wikipedia.org/wiki/Portal:Gene_Wiki) or [ProteinBoxBot](https://www.wikidata.org/wiki/User:ProteinBoxBot).
 
