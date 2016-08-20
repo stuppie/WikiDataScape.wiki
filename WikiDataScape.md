@@ -33,3 +33,16 @@ You can also make a node query-able using WikiDataScape by simply
 - right click on the node, and click `Lookup` under the `WikiData` submenu
 
 ### Property Queries
+
+Insert nice example
+
+
+### What Links Here?
+
+WikiData properties are directional. For example a statement about the item for Mount Everest (indicating it is a mountain):
+
+>[Mount Everest](https://www.wikidata.org/wiki/Q513) (item) → [instance of](https://www.wikidata.org/wiki/P31) (property) → [mountain](https://www.wikidata.org/wiki/Q8502) (value)
+
+indicates that `Mount Everest` is an `instance of` a `mountain`, and not the other way around. If we wanted to find all entities that are `instance of` a `mountain`, we would need to do a "Backlinks" query, AKA [What links here?](https://en.wikipedia.org/wiki/Help:What_links_here)
+
+To do this, 
