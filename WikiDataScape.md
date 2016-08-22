@@ -5,7 +5,7 @@ The purpose of this app is for the query, navigation, and data discovery of link
 
 ## Usage
 
-### Creating Nodes
+### <a name="creating-nodes"></a>Creating Nodes
 
 There are several ways new nodes can be added.
 
@@ -45,4 +45,8 @@ WikiData properties are directional. For example a statement about the item for 
 
 indicates that `Mount Everest` is an `instance of` a `mountain`, and not the other way around. If we wanted to find all entities that are `instance of` a `mountain`, we would need to do a "Backlinks" query, AKA [What links here?](https://en.wikipedia.org/wiki/Help:What_links_here)
 
-To do this, 
+As an exmaple:
+
+>[diabetes mellitus](https://www.wikidata.org/wiki/Q12206) → [subclass of](https://www.wikidata.org/wiki/P279) → [glucose metabolism disease](https://www.wikidata.org/wiki/Q18556224)
+
+To find all items that are subclass of `glucose metabolism disease`, first we would create the `glucose metabolism disease` node (see the [[Creating Nodes|WikiDataScape#creating-nodes]] section). Then, highlight the node, right-click, and select `Perform "What links here?" query`. Then right-click on the node again, and sub-menu called `What links here?` will be present under the `WikiData` menu. Click `subclass of`. All diseases that are `subclass of` `glucose metabolism disease` will be drawn into the network.
